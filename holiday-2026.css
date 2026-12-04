@@ -1,0 +1,441 @@
+/* ==========================================================================
+   B2BProspects.io — Holiday 2026 campaign layer
+   Palette: lavender, midnight violet, champagne gold.
+   Scoped to .holiday-* classes only. Does not alter existing page styles.
+   ========================================================================== */
+
+.holiday-bar,
+.holiday-promo,
+.holiday-band,
+.holiday-price-strip,
+.holiday-chip,
+.holiday-save {
+  box-sizing: border-box;
+}
+
+/* ---------- Shared bits ---------- */
+
+.holiday-bell {
+  flex: 0 0 auto;
+  color: #b08a3e;
+}
+
+.holiday-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #8a6a2f;
+}
+
+.holiday-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: #241244;
+  color: #fbf7ee !important;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .01em;
+  text-decoration: none !important;
+  border: 1px solid rgba(198, 166, 100, .55);
+  box-shadow: 0 8px 20px rgba(36, 18, 68, .18);
+  white-space: nowrap;
+  transition: background .18s ease, box-shadow .18s ease;
+}
+
+.holiday-cta:hover {
+  background: #33205c;
+  box-shadow: 0 10px 26px rgba(36, 18, 68, .24);
+}
+
+.holiday-cta:focus-visible {
+  outline: 3px solid rgba(198, 166, 100, .65);
+  outline-offset: 2px;
+}
+
+.holiday-was {
+  color: #8b8399;
+  font-weight: 600;
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+  letter-spacing: 0;
+}
+
+/* ---------- Slim announcement bar (homepage) ---------- */
+
+.holiday-bar {
+  position: relative;
+  z-index: 101;
+  background: linear-gradient(90deg, #efe7ff 0%, #f6efff 52%, #fbf3e6 100%);
+  border-bottom: 1px solid rgba(60, 35, 110, .10);
+  color: #241244;
+}
+
+.holiday-bar__inner {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 9px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.holiday-bar__text {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+}
+
+.holiday-bar__text strong {
+  font-weight: 850;
+  letter-spacing: .01em;
+}
+
+.holiday-bar__price {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.holiday-bar__price .holiday-was {
+  font-size: 12px;
+}
+
+.holiday-bar__price b {
+  font-size: 15px;
+  font-weight: 900;
+  color: #4b1d95;
+}
+
+.holiday-bar .holiday-cta {
+  padding: 7px 14px;
+  font-size: 11.5px;
+}
+
+/* ---------- Homepage promotional section ---------- */
+
+.holiday-promo {
+  padding: 20px 0 6px;
+}
+
+.holiday-promo__card {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(240px, .75fr);
+  gap: 26px;
+  align-items: center;
+  padding: 28px 32px;
+  border-radius: 20px;
+  border: 1px solid rgba(60, 35, 110, .13);
+  background:
+    radial-gradient(120% 180% at 0% 0%, rgba(255, 255, 255, .92) 0%, rgba(255, 255, 255, 0) 55%),
+    linear-gradient(118deg, #eee4ff 0%, #f7f0ff 56%, #fbf3e5 100%);
+  box-shadow: 0 18px 46px rgba(36, 18, 68, .09);
+}
+
+.holiday-promo__card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, #c6a664 0%, #e8d7ae 42%, rgba(198, 166, 100, 0) 100%);
+}
+
+.holiday-promo__copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.holiday-promo h2 {
+  margin: 0;
+  font-size: clamp(26px, 2.7vw, 34px);
+  line-height: 1.08;
+  letter-spacing: -.9px;
+  color: #241244;
+}
+
+.holiday-promo h2 span {
+  font-size: .52em;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: #5a5470;
+}
+
+.holiday-promo p {
+  margin: 0;
+  max-width: 560px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #4d4560;
+}
+
+.holiday-promo__action {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding-left: 26px;
+  border-left: 1px solid rgba(60, 35, 110, .12);
+}
+
+.holiday-promo__price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  color: #241244;
+}
+
+.holiday-promo__price .holiday-was {
+  font-size: 17px;
+}
+
+.holiday-promo__price b {
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: -1.4px;
+  color: #3b1478;
+}
+
+.holiday-promo__price span {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5a5470;
+}
+
+.holiday-fineprint {
+  font-size: 10.5px;
+  color: #6e6784;
+}
+
+/* ---------- Pricing-card treatments ---------- */
+
+.holiday-chip {
+  position: absolute;
+  top: -10px;
+  left: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #241244;
+  color: #f3e7c9;
+  font-size: 8px;
+  font-weight: 850;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.holiday-save {
+  margin: 2px 0 9px;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #8a6a2f;
+}
+
+.holiday-price-card .price,
+.holiday-price-card .big-price {
+  color: #3b1478;
+}
+
+.holiday-price-card .price .holiday-was,
+.holiday-price-card .big-price .holiday-was {
+  font-size: .58em;
+  margin-right: 7px;
+}
+
+/* ---------- Product-page band (dark theme) ---------- */
+
+.holiday-band {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: center;
+  max-width: 860px;
+  margin: 0 auto 24px;
+  padding: 20px 24px;
+  border-radius: 16px;
+  border: 1px solid rgba(198, 166, 100, .38);
+  background:
+    radial-gradient(120% 170% at 100% 0%, rgba(139, 92, 246, .38) 0%, rgba(139, 92, 246, 0) 58%),
+    linear-gradient(135deg, #1a0e30 0%, #241244 56%, #2e1a50 100%);
+  color: #f7f2ff;
+  box-shadow: 0 20px 50px rgba(12, 5, 32, .30);
+}
+
+.holiday-band::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, #c6a664 0%, #e8d7ae 45%, rgba(198, 166, 100, 0) 100%);
+}
+
+.holiday-band__icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgba(198, 166, 100, .14);
+  border: 1px solid rgba(198, 166, 100, .40);
+}
+
+.holiday-band__icon .holiday-bell {
+  color: #e2c98f;
+}
+
+.holiday-band__copy {
+  min-width: 0;
+}
+
+.holiday-band__copy .holiday-eyebrow {
+  color: #e2c98f;
+}
+
+.holiday-band h3 {
+  margin: 4px 0 4px;
+  font-size: 21px;
+  line-height: 1.15;
+  letter-spacing: -.4px;
+  color: #fbf7ee;
+  font-weight: 850;
+}
+
+.holiday-band h3 .holiday-was {
+  font-size: .68em;
+  color: #b9aecb;
+  margin-left: 8px;
+}
+
+.holiday-band p {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: #cfc4e4;
+}
+
+.holiday-band p .holiday-was {
+  color: #b9aecb;
+}
+
+.holiday-band .holiday-cta {
+  background: #f3e7c9;
+  color: #241244 !important;
+  border-color: rgba(255, 255, 255, .35);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .24);
+}
+
+.holiday-band .holiday-cta:hover {
+  background: #fbf3df;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+  .holiday-promo__card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 24px;
+  }
+
+  .holiday-promo__action {
+    padding-left: 0;
+    padding-top: 16px;
+    border-left: 0;
+    border-top: 1px solid rgba(60, 35, 110, .12);
+    width: 100%;
+  }
+
+  .holiday-band {
+    grid-template-columns: auto minmax(0, 1fr);
+    row-gap: 14px;
+  }
+
+  .holiday-band .holiday-cta {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .holiday-bar__inner {
+    width: min(100% - 24px, 1180px);
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+    padding: 8px 0;
+    text-align: center;
+  }
+
+  .holiday-bar__text {
+    font-size: 12px;
+  }
+
+  .holiday-bar__price .holiday-was {
+    font-size: 11px;
+  }
+
+  .holiday-bar .holiday-bell {
+    width: 16px;
+    height: 16px;
+  }
+
+  .holiday-bar .holiday-cta {
+    width: auto;
+    max-width: none;
+    padding: 6px 12px;
+    font-size: 11px;
+  }
+
+  .holiday-promo {
+    padding-top: 14px;
+  }
+
+  .holiday-promo__card {
+    padding: 22px 18px;
+    border-radius: 16px;
+  }
+
+  .holiday-promo__price b {
+    font-size: 34px;
+  }
+
+  .holiday-band {
+    padding: 18px;
+    border-radius: 14px;
+  }
+
+  .holiday-band__icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .holiday-band h3 {
+    font-size: 18px;
+  }
+}

@@ -17,11 +17,3 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",
     }
   }
 }));
-
-// Published Chrome Web Store listing: send CTA buttons directly to the live extension.
-const CHROME_STORE_URL="https://chromewebstore.google.com/detail/mnpdkbcgcdhegdmcjgfeiidcdmdfjkcg";
-document.querySelectorAll('a.btn[href="/chrome-extension/"], a.nav-cta[href="/chrome-extension/"]').forEach(a=>{
-  a.href=CHROME_STORE_URL;
-  a.target="_blank";
-  a.rel="noopener noreferrer";
-});

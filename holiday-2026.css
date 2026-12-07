@@ -439,3 +439,28 @@
     font-size: 18px;
   }
 }
+
+/* Slow, subtle holiday bell ring */
+.holiday-bell{
+  transform-origin: 50% 12%;
+  animation: holiday-bell-ring 6s ease-in-out infinite;
+}
+@keyframes holiday-bell-ring{
+  0%, 8%, 100% { transform: rotate(0deg); }
+  2% { transform: rotate(7deg); }
+  4% { transform: rotate(-6deg); }
+  6% { transform: rotate(4deg); }
+  7.5% { transform: rotate(-2deg); }
+}
+@media (prefers-reduced-motion: reduce){
+  .holiday-bell{ animation: none; }
+}
+
+/* High-contrast sitewide holiday bar text */
+.holiday-bar,
+.holiday-bar *{color:#241244!important}
+.holiday-bar__text strong{color:#241244!important}
+.holiday-bar__price .holiday-was{color:#7d7486!important}
+.holiday-bar__price b{color:#4b1d95!important}
+.holiday-bar .holiday-bell{color:#b08a3e!important}
+.holiday-bar .holiday-cta{color:#fbf7ee!important}

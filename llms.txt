@@ -10,7 +10,7 @@ https://b2bprospects.io/
 - Features: https://b2bprospects.io/features/
 - How it works: https://b2bprospects.io/how-it-works/
 - Chrome Extension: https://b2bprospects.io/chrome-extension/
-- Pricing: https://b2bprospects.io/chrome-extension/
+- Pricing: https://b2bprospects.io/pricing/
 - FAQ: https://b2bprospects.io/faq/
 - Contact: https://b2bprospects.io/contact/
 
@@ -29,9 +29,16 @@ https://b2bprospects.io/
 
 ## Chrome Extension pricing
 - Free: first 100 records
-- Pro Monthly: $49/month
+- Pro Monthly: $29/month
 - Pro Annual: $190/year
 - Official Chrome Web Store listing: https://chromewebstore.google.com/detail/b2bprospectsio-intelligen/mnpdkbcgcdhegdmcjgfeiidcdmdfjkcg
 
 ## About
 B2BProspects.io is a commercial website-data extraction and prospecting product. Use the official website pages above as the primary sources for current product information.
+## Platform guides
+- Zillow scraper: https://b2bprospects.io/zillow-scraper/
+- Realtor.com scraper: https://b2bprospects.io/realtor-com-scraper/
+- eXp Realty data extraction: https://b2bprospects.io/extract-exp-realty-data/
+- OneReal data extractor: https://b2bprospects.io/onereal-data-extractor/
+- All-in-one real estate scraper: https://b2bprospects.io/all-in-one-real-estate-scraper/
+- Real estate data extraction: https://b2bprospects.io/real-estate-data-extraction/

@@ -1,0 +1,21 @@
+# Changed/new site files in this subset
+
+## New pages
+- /all-in-one-real-estate-scraper/index.html
+- /real-estate-data-extraction/index.html
+- /realtor-com-scraper/index.html
+- /onereal-data-extractor/index.html
+- /zillow-scraper/index.html
+
+## Upgraded pages
+- /business-data-extractor/index.html
+- /extract-exp-realty-data/index.html
+- /website-to-csv/index.html
+
+## Modified SEO/support files
+- /index.html
+- /chrome-extension/index.html
+- /pricing/index.html
+- /sitemap.xml
+- /llms.txt
+- /image-sitemap.xml
